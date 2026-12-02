@@ -1,6 +1,6 @@
 # Análisis de Movilidad Urbana y Productividad Económica en LATAM
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/acalixtroq/Portafolio-Alberto-Calixtro/blob/main/Analisis_Movilidad_Economia.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/acalixtroq/urban-mobility-analysis/blob/main/Analisis_Movilidad_Economia.ipynb)
 
 ## 🎯 Contexto y Objetivo del Proyecto
 El crecimiento económico urbano suele venir acompañado de mayor demanda de transporte, pero ¿es la congestión vehicular un síntoma inevitable del desarrollo económico o un reflejo de ineficiencia en infraestructura?
